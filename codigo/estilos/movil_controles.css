@@ -1,0 +1,313 @@
+button,
+.btn-jugar,
+.btn-control-movil,
+.btn-controles-pad,
+.controles-moviles,
+.controles-moviles * {
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Botón Jugar Ahora verde y ubicado debajo de su tarjeta en el menú */
+.card-juego {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn-jugar,
+.btn-jugar:disabled {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+    touch-action: manipulation;
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    margin: 14px auto 0;
+    padding: 11px 18px;
+    background: #16a34a !important;
+    color: #ffffff !important;
+    border: 2px solid #14532d !important;
+    border-radius: 12px;
+    box-shadow: 0 4px 0 #14532d;
+    font-weight: 800;
+    font-size: 15px;
+    text-align: center;
+}
+
+.btn-jugar:hover {
+    background: #22c55e !important;
+}
+
+.btn-jugar:active,
+.btn-jugar.presionado {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #14532d;
+    background: #15803d !important;
+}
+
+.btn-controles-pad {
+    touch-action: manipulation;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    border: 2px solid #1d2d44;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #1d2d44;
+    box-shadow: 0 2px 0 #1d2d44;
+    cursor: pointer;
+}
+
+.btn-controles-pad:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #1d2d44;
+    background: #ffd166;
+}
+
+/* Mensaje para poner el celular de lado (horizontal) — visible solo en móvil vertical */
+.aviso-rotar-celular {
+    display: none;
+    width: calc(100% - 16px);
+    max-width: 884px;
+    margin: 6px auto 0;
+    padding: 8px 12px;
+    background: #fef08a;
+    color: #1e293b;
+    border: 2px solid #eab308;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 800;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Barra de instrucciones para computadora */
+.barra-controles-pc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    max-width: 900px;
+    margin: 6px auto 0;
+    padding: 6px 10px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 2px solid #1d2d44;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.chip-tecla {
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #1d2d44;
+    background: #fef3c7;
+    border: 1.5px solid #f59e0b;
+    border-radius: 8px;
+}
+
+/* Contenedor del canvas siempre en bloque propio */
+#area-canvas-contenedor {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 8px auto 0;
+    padding: 0 8px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 900 / 520;
+    margin: 0 auto;
+    border-radius: 12px;
+    touch-action: none;
+    box-sizing: border-box;
+}
+
+/* Controles táctiles debajo del cuadro del juego */
+.controles-moviles {
+    display: none;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    width: calc(100% - 16px);
+    max-width: 884px;
+    margin: 8px auto 28px;
+    padding: 12px 14px;
+    background: #1d2d44;
+    border-radius: 18px;
+    box-sizing: border-box;
+    clear: both;
+}
+
+.controles-moviles.activo {
+    display: flex;
+}
+
+.grupo-dpad,
+.grupo-acciones {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Subir y bajar del mismo tamaño que los botones laterales */
+.grupo-vertical-dpad {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-control-movil {
+    min-width: 84px;
+    height: 78px;
+    padding: 0 18px;
+    font-size: 24px;
+    font-weight: 800;
+    border: 2px solid #111827;
+    border-radius: 16px;
+    background: #ffffff;
+    color: #111827;
+    box-shadow: 0 4px 0 #111827;
+    cursor: pointer;
+}
+
+.btn-mini-dpad {
+    min-width: 84px;
+    height: 78px;
+    padding: 0 18px;
+    font-size: 24px;
+    border-radius: 16px;
+}
+
+.btn-control-movil:active,
+.btn-control-movil.presionado {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #111827;
+    background: #ffd166;
+}
+
+.btn-fuego-movil {
+    background: #ff5400;
+    color: #ffffff;
+}
+
+/* CELULAR EN VERTICAL (PORTRAIT) */
+@media (max-width: 650px) and (orientation: portrait) {
+    .aviso-rotar-celular {
+        display: block;
+    }
+
+    .barra-controles-pc {
+        display: none;
+    }
+
+    #area-canvas-contenedor {
+        margin-top: 8px;
+        padding: 0 6px;
+    }
+
+    .controles-moviles {
+        width: calc(100% - 12px);
+        margin-top: 10px;
+        margin-bottom: 34px;
+        padding: 12px;
+    }
+
+    .btn-control-movil {
+        min-width: 78px;
+        height: 74px;
+        padding: 0 15px;
+        font-size: 22px;
+    }
+
+    .btn-mini-dpad {
+        min-width: 78px;
+        height: 74px;
+        padding: 0 15px;
+        font-size: 22px;
+    }
+}
+
+/* CELULAR EN HORIZONTAL (LANDSCAPE) — CONTROLES ELEVADOS LEJOS DEL BORDE INFERIOR */
+@media (orientation: landscape) and (max-height: 540px) {
+    .aviso-rotar-celular,
+    .barra-controles-pc {
+        display: none;
+    }
+
+    .barra-juego {
+        padding: 3px 10px;
+        min-height: 36px;
+    }
+
+    #area-canvas-contenedor {
+        width: 100%;
+        max-width: 100vw;
+        margin: 2px auto 0;
+        padding: 0 4px;
+    }
+
+    #gameCanvas {
+        width: auto;
+        height: calc(100dvh - 44px);
+        max-width: calc(100vw - 12px);
+        max-height: calc(100dvh - 44px);
+        aspect-ratio: 900 / 520;
+    }
+
+    .controles-moviles.activo {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: auto;
+        top: 54%;
+        transform: translateY(-50%);
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0 12px;
+        background: transparent;
+        pointer-events: none;
+        z-index: 40;
+    }
+
+    .controles-moviles .grupo-dpad,
+    .controles-moviles .grupo-acciones {
+        pointer-events: auto;
+        background: rgba(29, 45, 68, 0.58);
+        backdrop-filter: blur(3px);
+        padding: 8px;
+        border-radius: 18px;
+    }
+
+    .btn-control-movil {
+        min-width: 72px;
+        height: 66px;
+        padding: 0 14px;
+        font-size: 20px;
+        opacity: 0.92;
+    }
+
+    .btn-mini-dpad {
+        min-width: 72px;
+        height: 66px;
+        padding: 0 14px;
+        font-size: 20px;
+    }
+}
