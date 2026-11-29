@@ -1,0 +1,23 @@
+name: Test Nube Juegos Tonchez
+
+on:
+  push:
+    branches: [ "Base_Juegos" ]
+  workflow_dispatch:
+
+jobs:
+  verificar-nube:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar PHP 8.4
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+
+      - name: Ejecutar prueba en la nube
+        env:
+          APP_URL: https://juegostonchez-production.up.railway.app
+        run: php test_nube.php
