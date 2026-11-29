@@ -76,7 +76,7 @@ document.getElementById('btn-entrar').addEventListener('click', async () => {
         ESTADO.jugador = data.jugador;
         document.getElementById('lbl-jugador').textContent = ESTADO.jugador.nombre;
         cambiarPantalla('pantalla-menu');
-        cargarTodosLosTop3();
+        cargarTodosLosTop5();
         reproducirMusica('menu');
     }
 });
@@ -86,23 +86,26 @@ function cambiarPantalla(id) {
     document.getElementById(id).classList.add('activa');
 }
 
-async function cargarTodosLosTop3() {
+async function cargarTodosLosTop5() {
     const juegos = ['mario', 'bomberman', 'kart', 'tycoon'];
-    const medallas = ['🥇', '🥈', '🥉'];
+    const medallas = ['🥇', '🥈', '🥉', '4️⃣', '5️⃣'];
     for (const j of juegos) {
         const res = await fetch(`api/ranking.php?juego=${j}`);
         const lista = await res.json();
         const box = document.getElementById(`top-${j}`);
         if (!box) continue;
-        if (!lista.length) {
+        if (!Array.isArray(lista) || !lista.length) {
             box.innerHTML = '<em>✨ Sin récords aún. ¡Sé el primero!</em>';
         } else {
-            box.innerHTML = '<strong>🏆 Top 3 Mejores:</strong>' + lista.map((item, idx) =>
+            box.innerHTML = '<strong>🏆 Top 5 Mejores:</strong>' + lista.slice(0, 5).map((item, idx) =>
                 `<div>${medallas[idx] || '#' + (idx + 1)} <b>${item.nombre}</b> • ⭐${item.aciertos} • ⏱️${item.tiempo_segundos}s</div>`
             ).join('');
         }
     }
 }
+
+// Alias por si algún archivo externo llama cargarTodosLosTop3
+const cargarTodosLosTop3 = cargarTodosLosTop5;
 
 function iniciarJuego(juego) {
     cancelAnimationFrame(ESTADO.loopId);
@@ -254,22 +257,34 @@ async function finalizarPartida(mensajeExtra = '') {
     clearInterval(ESTADO.timerInterval);
     cancelAnimationFrame(ESTADO.loopId);
 
-    await fetch('api/ranking.php', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-            jugador_id: ESTADO.jugador.id,
-            juego: ESTADO.juegoActual,
-            aciertos: ESTADO.aciertos,
-            tiempo: ESTADO.tiempo
-        })
-    });
+    let avisoRanking = '';
+    try {
+        const res = await fetch('api/ranking.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                jugador_id: ESTADO.jugador.id,
+                juego: ESTADO.juegoActual,
+                aciertos: ESTADO.aciertos,
+                tiempo: ESTADO.tiempo
+            })
+        });
+        const dataRanking = await res.json();
+        if (dataRanking && dataRanking.guardado === false) {
+            avisoRanking = `<br><span style="color:#ffb703;">⚠️ ${dataRanking.mensaje || 'No superaste el Top 5; la partida no se guardó.'}</span>`;
+        } else if (dataRanking && dataRanking.guardado === true) {
+            avisoRanking = `<br><span style="color:#4cc9f0;">🏆 ¡Entraste al Top 5! Partida guardada.</span>`;
+        }
+    } catch (_) {
+        avisoRanking = '';
+    }
 
     document.getElementById('resumen-final').innerHTML = `
         Jugador: <strong>${ESTADO.jugador.nombre}</strong><br>
         Aciertos: <strong>${ESTADO.aciertos}</strong><br>
-        Tiempo total: <strong>${ESTADO.tiempo} segundos</strong><br>
-        ${mensajeExtra}
+        Tiempo total: <strong>${ESTADO.tiempo} segundos</strong>
+        ${avisoRanking}
+        ${mensajeExtra ? `<br>${mensajeExtra}` : ''}
     `;
     document.getElementById('modal-victoria').classList.add('activo');
 }
@@ -294,6 +309,6 @@ function volverAlMenu() {
         window._pinguDueloCleanup();
     }
     cambiarPantalla('pantalla-menu');
-    cargarTodosLosTop3();
+    cargarTodosLosTop5();
     reproducirMusica('menu');
 }
