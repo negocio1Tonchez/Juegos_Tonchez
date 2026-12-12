@@ -4,14 +4,12 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: 'Verdana', 'Trebuchet MS', 'Segoe UI', sans-serif;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 
 body {
-    background-color: #f4efe6;
-    background-image: radial-gradient(#d6cfc2 1.25px, transparent 1.25px);
-    background-size: 22px 22px;
-    color: #18181b;
+    background-color: #eef2f6;
+    color: #0f172a;
     min-height: 100vh;
 }
 
@@ -35,11 +33,11 @@ body {
 }
 
 .card-login {
-    background: #fffdf9;
+    background: #ffffff;
     padding: 34px 28px;
-    border-radius: 14px;
-    border: 2.5px solid #18181b;
-    box-shadow: 7px 7px 0px #18181b;
+    border-radius: 16px;
+    border: 2px solid #cbd5e1;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
     text-align: center;
     width: 100%;
     max-width: 410px;
@@ -49,161 +47,146 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: #fde047;
-    border: 2px solid #18181b;
+    background: #e0f2fe;
+    border: 2px solid #0284c7;
     width: 66px;
     height: 66px;
-    border-radius: 12px;
+    border-radius: 16px;
     font-size: 2.05rem;
     margin-bottom: 12px;
-    box-shadow: 3px 3px 0px #18181b;
 }
 
 .logo-tonchez {
-    font-size: 1.95rem;
-    font-weight: 900;
-    letter-spacing: 0.4px;
-    text-transform: uppercase;
-    color: #18181b;
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+    color: #0f172a;
     margin-bottom: 6px;
 }
 
 .subtitulo-ninos {
     font-size: 0.96rem;
-    color: #52525b;
-    font-weight: 700;
+    color: #475569;
+    font-weight: 600;
 }
 
 .card-login input {
     width: 100%;
     padding: 13px 16px;
     margin: 20px 0;
-    border: 2px solid #18181b;
-    border-radius: 10px;
+    border: 2px solid #94a3b8;
+    border-radius: 12px;
     font-size: 1.04rem;
-    font-weight: 800;
+    font-weight: 700;
     text-align: center;
-    color: #18181b;
-    background: #f4efe6;
-    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+    color: #0f172a;
+    background: #f8fafc;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
 
 .card-login input::placeholder {
-    color: #71717a;
+    color: #64748b;
 }
 
 .card-login input:focus {
     outline: none;
     background: #ffffff;
-    box-shadow: 3px 3px 0px #2563eb;
+    border-color: #0f172a;
+    box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.12);
 }
 
 .btn-principal {
-    background: #2563eb;
+    background: #0f172a;
     color: #ffffff;
-    border: 2px solid #18181b;
-    border-radius: 10px;
+    border: 2px solid #0f172a;
+    border-radius: 12px;
     padding: 12px 22px;
     font-size: 1.02rem;
-    font-weight: 800;
+    font-weight: 700;
     cursor: pointer;
-    box-shadow: 4px 4px 0px #18181b;
-    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+    transition: background 0.15s ease, transform 0.12s ease;
 }
 
 .btn-principal:hover {
-    background: #1d4ed8;
-    transform: translate(-1px, -1px);
-    box-shadow: 5px 5px 0px #18181b;
+    background: #1e293b;
+    transform: translateY(-1px);
 }
 
 .btn-principal:active {
-    transform: translate(2px, 2px);
-    box-shadow: 2px 2px 0px #18181b;
+    transform: translateY(0);
 }
 
 /* BARRAS */
 .barra-superior {
-    background: #fffdf9;
+    background: #ffffff;
     padding: 12px 24px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    border-bottom: 2.5px solid #18181b;
-    box-shadow: 0 4px 0px #18181b;
+    border-bottom: 2px solid #cbd5e1;
     flex-shrink: 0;
 }
 
 .barra-juego {
-    background: #18181b !important;
+    background: #ffffff !important;
     padding: 11px 22px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    border-bottom: 2.5px solid #facc15 !important;
+    border-bottom: 2px solid #cbd5e1 !important;
     flex-shrink: 0;
 }
 
 #titulo-juego-activo {
-    color: #fef08a !important;
+    color: #0f172a !important;
     font-size: 1.12rem;
-    font-weight: 900;
-    letter-spacing: 0.2px;
+    font-weight: 800;
+    letter-spacing: -0.2px;
 }
 
 .marca {
-    font-size: 1.3rem;
-    font-weight: 900;
-    text-transform: uppercase;
-    letter-spacing: 0.4px;
-    color: #18181b;
+    font-size: 1.28rem;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+    color: #0f172a;
 }
 
 .info-jugador {
-    background: #fde047;
-    border: 2px solid #18181b;
+    background: #f1f5f9;
+    border: 1.5px solid #cbd5e1;
     padding: 6px 15px;
-    border-radius: 8px;
-    font-weight: 800;
-    color: #18181b;
-    box-shadow: 2px 2px 0px #18181b;
+    border-radius: 999px;
+    font-weight: 700;
+    color: #0f172a;
 }
 
 .btn-volver,
 .btn-secundario {
     background: #ffffff;
-    color: #18181b;
-    border: 2px solid #18181b;
+    color: #0f172a;
+    border: 1.5px solid #94a3b8;
     border-radius: 10px;
     padding: 8px 15px;
-    font-weight: 800;
+    font-weight: 700;
     cursor: pointer;
-    box-shadow: 3px 3px 0px #18181b;
-    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+    transition: background 0.15s ease, border-color 0.15s ease;
 }
 
 .btn-volver:hover,
 .btn-secundario:hover {
-    background: #fef08a;
-    transform: translate(-1px, -1px);
-    box-shadow: 4px 4px 0px #18181b;
-}
-
-.btn-volver:active,
-.btn-secundario:active {
-    transform: translate(2px, 2px);
-    box-shadow: 1px 1px 0px #18181b;
+    background: #f1f5f9;
+    border-color: #0f172a;
 }
 
 .barra-controles,
 .barra-controles-pc {
-    background: #e7e1d6 !important;
+    background: #e2e8f0 !important;
     border: none !important;
-    border-bottom: 2px solid #18181b !important;
+    border-bottom: 1.5px solid #cbd5e1 !important;
     border-radius: 0 !important;
     padding: 8px 16px;
     display: flex;
@@ -218,14 +201,13 @@ body {
 }
 
 .chip-tecla {
-    background: #fffdf9;
-    border: 1.5px solid #18181b;
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
     border-radius: 8px;
     padding: 5px 11px;
     font-size: 0.84rem;
-    font-weight: 800;
-    color: #18181b;
-    box-shadow: 2px 2px 0px #18181b;
+    font-weight: 700;
+    color: #1e293b;
 }
 
 /* MENÚ DE 4 CUADROS */
@@ -240,36 +222,37 @@ body {
 }
 
 .card-juego {
-    background: #fffdf9;
-    border-radius: 14px;
+    background: #ffffff;
+    border-radius: 16px;
     padding: 22px 20px;
     text-align: center;
-    border: 2.5px solid #18181b;
-    box-shadow: 6px 6px 0px #18181b;
+    border: 2px solid #cbd5e1;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    transition: transform 0.14s ease, box-shadow 0.14s ease;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
 }
 
 .card-juego:hover {
-    transform: translate(-2px, -3px);
-    box-shadow: 9px 9px 0px #18181b;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+    border-color: #64748b;
 }
 
-.tema-mario { border-top: 8px solid #dc2626; }
+.tema-mario { border-top: 6px solid #dc2626; }
 .tema-mario .btn-jugar { background: #dc2626; }
 .tema-mario .btn-jugar:hover { background: #b91c1c; }
 
-.tema-bomber { border-top: 8px solid #7c3aed; }
+.tema-bomber { border-top: 6px solid #7c3aed; }
 .tema-bomber .btn-jugar { background: #7c3aed; }
 .tema-bomber .btn-jugar:hover { background: #6d28d9; }
 
-.tema-kart { border-top: 8px solid #0284c7; }
+.tema-kart { border-top: 6px solid #0284c7; }
 .tema-kart .btn-jugar { background: #0284c7; }
 .tema-kart .btn-jugar:hover { background: #0369a1; }
 
-.tema-tycoon { border-top: 8px solid #059669; }
+.tema-tycoon { border-top: 6px solid #059669; }
 .tema-tycoon .btn-jugar { background: #059669; }
 .tema-tycoon .btn-jugar:hover { background: #047857; }
 
@@ -280,28 +263,28 @@ body {
 }
 
 .card-juego h2 {
-    font-size: 1.22rem;
-    font-weight: 900;
-    color: #18181b;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #0f172a;
     margin-bottom: 6px;
 }
 
 .card-juego p {
     font-size: 0.9rem;
-    color: #52525b;
-    font-weight: 600;
-    line-height: 1.4;
+    color: #475569;
+    font-weight: 500;
+    line-height: 1.45;
 }
 
 .top3-box {
-    background: #f4efe6;
-    border: 1.5px solid #18181b;
-    border-radius: 10px;
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
     padding: 10px 12px;
     margin: 14px 0;
     font-size: 0.84rem;
-    color: #27272a;
-    font-weight: 700;
+    color: #334155;
+    font-weight: 600;
     text-align: left;
 }
 
@@ -311,24 +294,21 @@ body {
 
 .btn-jugar {
     color: #ffffff;
-    border: 2px solid #18181b;
-    border-radius: 10px;
-    padding: 11px 16px;
+    border: none;
+    border-radius: 11px;
+    padding: 12px 16px;
     font-size: 0.98rem;
-    font-weight: 800;
+    font-weight: 700;
     cursor: pointer;
-    box-shadow: 3px 3px 0px #18181b;
-    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+    transition: background 0.15s ease, transform 0.12s ease;
 }
 
 .btn-jugar:hover {
-    transform: translate(-1px, -1px);
-    box-shadow: 4px 4px 0px #18181b;
+    transform: translateY(-1px);
 }
 
 .btn-jugar:active {
-    transform: translate(2px, 2px);
-    box-shadow: 1px 1px 0px #18181b;
+    transform: translateY(0);
 }
 
 /* ÁREA DE JUEGO */
@@ -347,9 +327,9 @@ canvas {
     max-width: 900px;
     height: auto;
     aspect-ratio: 900 / 520;
-    border: 3px solid #18181b !important;
-    border-radius: 12px;
-    box-shadow: 6px 6px 0px #18181b;
+    border: 2px solid #94a3b8 !important;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
 }
 
 .hud-stats {
@@ -360,13 +340,13 @@ canvas {
 }
 
 .pill-hud {
-    background: #27272a;
-    border: 1.5px solid #a1a1aa;
-    color: #fafafa;
+    background: #f1f5f9;
+    border: 1.5px solid #cbd5e1;
+    color: #0f172a;
     padding: 5px 12px;
-    border-radius: 8px;
+    border-radius: 999px;
     font-size: 0.86rem;
-    font-weight: 800;
+    font-weight: 700;
 }
 
 .pill-hud:empty {
@@ -374,20 +354,19 @@ canvas {
 }
 
 .btn-controles-pad {
-    background: #fde047;
-    border: 1.5px solid #18181b;
-    color: #18181b;
+    background: #e0f2fe;
+    border: 1.5px solid #0284c7;
+    color: #0369a1;
     padding: 5px 12px;
-    border-radius: 8px;
+    border-radius: 999px;
     font-size: 0.85rem;
-    font-weight: 800;
+    font-weight: 700;
     cursor: pointer;
-    transition: transform 0.12s ease, background 0.12s ease;
+    transition: background 0.15s ease;
 }
 
 .btn-controles-pad:hover {
-    background: #facc15;
-    transform: translateY(-1px);
+    background: #bae6fd;
 }
 
 /* MODALES */
@@ -395,7 +374,7 @@ canvas {
     display: none;
     position: fixed;
     inset: 0;
-    background: rgba(24, 24, 27, 0.72);
+    background: rgba(15, 23, 42, 0.55);
     justify-content: center;
     align-items: center;
     z-index: 999;
@@ -407,34 +386,34 @@ canvas {
 }
 
 .modal-contenido {
-    background: #fffdf9;
-    border: 2.5px solid #18181b;
-    color: #18181b;
-    border-radius: 14px;
+    background: #ffffff;
+    border: 2px solid #cbd5e1;
+    color: #0f172a;
+    border-radius: 18px;
     padding: 26px 22px;
     max-width: 480px;
     width: 100%;
     text-align: center;
-    box-shadow: 7px 7px 0px #18181b;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
 }
 
 .badge-materia {
     display: inline-block;
-    background: #fde047;
-    border: 1.5px solid #18181b;
-    color: #18181b;
+    background: #e0e7ff;
+    border: 1px solid #a5b4fc;
+    color: #3730a3;
     padding: 4px 12px;
-    border-radius: 8px;
+    border-radius: 999px;
     font-size: 0.82rem;
-    font-weight: 900;
+    font-weight: 700;
     margin-bottom: 10px;
-    letter-spacing: 0.3px;
+    letter-spacing: 0.2px;
 }
 
 .texto-pregunta {
     font-size: 1.12rem;
-    font-weight: 800;
-    color: #18181b;
+    font-weight: 700;
+    color: #0f172a;
     margin: 14px 0 18px;
     line-height: 1.45;
 }
@@ -447,28 +426,26 @@ canvas {
 }
 
 .btn-opcion {
-    background: #f4efe6;
-    border: 2px solid #18181b;
-    color: #18181b;
-    border-radius: 10px;
+    background: #f8fafc;
+    border: 1.5px solid #94a3b8;
+    color: #0f172a;
+    border-radius: 12px;
     padding: 11px 14px;
     font-size: 0.98rem;
-    font-weight: 800;
+    font-weight: 700;
     cursor: pointer;
-    box-shadow: 3px 3px 0px #18181b;
-    transition: background 0.12s ease, transform 0.12s ease, box-shadow 0.12s ease;
+    transition: background 0.15s ease, border-color 0.15s ease;
 }
 
 .btn-opcion:hover {
-    background: #fde047;
-    transform: translate(-1px, -1px);
-    box-shadow: 4px 4px 0px #18181b;
+    background: #e0f2fe;
+    border-color: #0284c7;
 }
 
 .resumen-texto {
     font-size: 1.02rem;
-    color: #3f3f46;
-    font-weight: 600;
+    color: #334155;
+    font-weight: 500;
     line-height: 1.6;
     margin: 14px 0 18px;
 }
