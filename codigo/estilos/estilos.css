@@ -8,8 +8,8 @@
 }
 
 body {
-    background-color: #eef2f6;
-    color: #0f172a;
+    background-color: #fdf8ee;
+    color: #27303f;
     min-height: 100vh;
 }
 
@@ -35,9 +35,9 @@ body {
 .card-login {
     background: #ffffff;
     padding: 34px 28px;
-    border-radius: 16px;
-    border: 2px solid #cbd5e1;
-    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    border-radius: 20px;
+    border: 2px solid #e2d9c8;
+    box-shadow: 0 12px 28px rgba(148, 130, 102, 0.14);
     text-align: center;
     width: 100%;
     max-width: 410px;
@@ -47,11 +47,11 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: #e0f2fe;
-    border: 2px solid #0284c7;
+    background: #fef3c7;
+    border: 2px solid #f59e0b;
     width: 66px;
     height: 66px;
-    border-radius: 16px;
+    border-radius: 18px;
     font-size: 2.05rem;
     margin-bottom: 12px;
 }
@@ -59,14 +59,14 @@ body {
 .logo-tonchez {
     font-size: 1.9rem;
     font-weight: 800;
-    letter-spacing: -0.4px;
-    color: #0f172a;
+    letter-spacing: -0.3px;
+    color: #1d4ed8;
     margin-bottom: 6px;
 }
 
 .subtitulo-ninos {
     font-size: 0.96rem;
-    color: #475569;
+    color: #526071;
     font-weight: 600;
 }
 
@@ -74,41 +74,42 @@ body {
     width: 100%;
     padding: 13px 16px;
     margin: 20px 0;
-    border: 2px solid #94a3b8;
-    border-radius: 12px;
+    border: 2px solid #cbd5e1;
+    border-radius: 14px;
     font-size: 1.04rem;
     font-weight: 700;
     text-align: center;
-    color: #0f172a;
+    color: #27303f;
     background: #f8fafc;
     transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
 
 .card-login input::placeholder {
-    color: #64748b;
+    color: #7c8a9c;
 }
 
 .card-login input:focus {
     outline: none;
     background: #ffffff;
-    border-color: #0f172a;
-    box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.12);
+    border-color: #0284c7;
+    box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.15);
 }
 
 .btn-principal {
-    background: #0f172a;
+    background: #0284c7;
     color: #ffffff;
-    border: 2px solid #0f172a;
-    border-radius: 12px;
-    padding: 12px 22px;
-    font-size: 1.02rem;
+    border: none;
+    border-radius: 14px;
+    padding: 12px 24px;
+    font-size: 1.04rem;
     font-weight: 700;
     cursor: pointer;
+    box-shadow: 0 6px 16px rgba(2, 132, 199, 0.25);
     transition: background 0.15s ease, transform 0.12s ease;
 }
 
 .btn-principal:hover {
-    background: #1e293b;
+    background: #0369a1;
     transform: translateY(-1px);
 }
 
@@ -125,7 +126,7 @@ body {
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    border-bottom: 2px solid #cbd5e1;
+    border-bottom: 2px solid #e2d9c8;
     flex-shrink: 0;
 }
 
@@ -137,12 +138,12 @@ body {
     align-items: center;
     flex-wrap: wrap;
     gap: 12px;
-    border-bottom: 2px solid #cbd5e1 !important;
+    border-bottom: 2px solid #e2d9c8 !important;
     flex-shrink: 0;
 }
 
 #titulo-juego-activo {
-    color: #0f172a !important;
+    color: #1d4ed8 !important;
     font-size: 1.12rem;
     font-weight: 800;
     letter-spacing: -0.2px;
@@ -152,24 +153,24 @@ body {
     font-size: 1.28rem;
     font-weight: 800;
     letter-spacing: -0.3px;
-    color: #0f172a;
+    color: #1d4ed8;
 }
 
 .info-jugador {
-    background: #f1f5f9;
-    border: 1.5px solid #cbd5e1;
+    background: #fef3c7;
+    border: 1.5px solid #f59e0b;
     padding: 6px 15px;
     border-radius: 999px;
     font-weight: 700;
-    color: #0f172a;
+    color: #78350f;
 }
 
 .btn-volver,
 .btn-secundario {
-    background: #ffffff;
-    color: #0f172a;
-    border: 1.5px solid #94a3b8;
-    border-radius: 10px;
+    background: #f8fafc;
+    color: #27303f;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 12px;
     padding: 8px 15px;
     font-weight: 700;
     cursor: pointer;
@@ -178,15 +179,16 @@ body {
 
 .btn-volver:hover,
 .btn-secundario:hover {
-    background: #f1f5f9;
-    border-color: #0f172a;
+    background: #e0f2fe;
+    border-color: #0284c7;
+    color: #0369a1;
 }
 
 .barra-controles,
 .barra-controles-pc {
-    background: #e2e8f0 !important;
+    background: #f3ede2 !important;
     border: none !important;
-    border-bottom: 1.5px solid #cbd5e1 !important;
+    border-bottom: 1.5px solid #e2d9c8 !important;
     border-radius: 0 !important;
     padding: 8px 16px;
     display: flex;
@@ -202,12 +204,12 @@ body {
 
 .chip-tecla {
     background: #ffffff;
-    border: 1.5px solid #cbd5e1;
-    border-radius: 8px;
-    padding: 5px 11px;
+    border: 1.5px solid #d6cbb8;
+    border-radius: 10px;
+    padding: 5px 12px;
     font-size: 0.84rem;
     font-weight: 700;
-    color: #1e293b;
+    color: #334155;
 }
 
 /* MENÚ DE 4 CUADROS */
@@ -223,38 +225,37 @@ body {
 
 .card-juego {
     background: #ffffff;
-    border-radius: 16px;
+    border-radius: 18px;
     padding: 22px 20px;
     text-align: center;
-    border: 2px solid #cbd5e1;
-    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+    border: 2px solid #e2d9c8;
+    box-shadow: 0 10px 24px rgba(148, 130, 102, 0.12);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .card-juego:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
-    border-color: #64748b;
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(148, 130, 102, 0.18);
 }
 
-.tema-mario { border-top: 6px solid #dc2626; }
-.tema-mario .btn-jugar { background: #dc2626; }
-.tema-mario .btn-jugar:hover { background: #b91c1c; }
+.tema-mario { border-top: 6px solid #ef4444; }
+.tema-mario .btn-jugar { background: #ef4444; }
+.tema-mario .btn-jugar:hover { background: #dc2626; }
 
-.tema-bomber { border-top: 6px solid #7c3aed; }
-.tema-bomber .btn-jugar { background: #7c3aed; }
-.tema-bomber .btn-jugar:hover { background: #6d28d9; }
+.tema-bomber { border-top: 6px solid #8b5cf6; }
+.tema-bomber .btn-jugar { background: #8b5cf6; }
+.tema-bomber .btn-jugar:hover { background: #7c3aed; }
 
-.tema-kart { border-top: 6px solid #0284c7; }
-.tema-kart .btn-jugar { background: #0284c7; }
-.tema-kart .btn-jugar:hover { background: #0369a1; }
+.tema-kart { border-top: 6px solid #0ea5e9; }
+.tema-kart .btn-jugar { background: #0ea5e9; }
+.tema-kart .btn-jugar:hover { background: #0284c7; }
 
-.tema-tycoon { border-top: 6px solid #059669; }
-.tema-tycoon .btn-jugar { background: #059669; }
-.tema-tycoon .btn-jugar:hover { background: #047857; }
+.tema-tycoon { border-top: 6px solid #10b981; }
+.tema-tycoon .btn-jugar { background: #10b981; }
+.tema-tycoon .btn-jugar:hover { background: #059669; }
 
 .icono-juego {
     font-size: 3rem;
@@ -265,25 +266,25 @@ body {
 .card-juego h2 {
     font-size: 1.2rem;
     font-weight: 800;
-    color: #0f172a;
+    color: #27303f;
     margin-bottom: 6px;
 }
 
 .card-juego p {
     font-size: 0.9rem;
-    color: #475569;
+    color: #526071;
     font-weight: 500;
     line-height: 1.45;
 }
 
 .top3-box {
-    background: #f8fafc;
-    border: 1.5px solid #e2e8f0;
+    background: #faf6ee;
+    border: 1.5px solid #e6ddd0;
     border-radius: 12px;
     padding: 10px 12px;
     margin: 14px 0;
     font-size: 0.84rem;
-    color: #334155;
+    color: #3f4b5b;
     font-weight: 600;
     text-align: left;
 }
@@ -295,11 +296,12 @@ body {
 .btn-jugar {
     color: #ffffff;
     border: none;
-    border-radius: 11px;
+    border-radius: 12px;
     padding: 12px 16px;
     font-size: 0.98rem;
     font-weight: 700;
     cursor: pointer;
+    box-shadow: 0 5px 14px rgba(15, 23, 42, 0.12);
     transition: background 0.15s ease, transform 0.12s ease;
 }
 
@@ -327,9 +329,9 @@ canvas {
     max-width: 900px;
     height: auto;
     aspect-ratio: 900 / 520;
-    border: 2px solid #94a3b8 !important;
-    border-radius: 14px;
-    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+    border: 2.5px solid #cbd5e1 !important;
+    border-radius: 16px;
+    box-shadow: 0 12px 26px rgba(148, 130, 102, 0.16);
 }
 
 .hud-stats {
@@ -342,7 +344,7 @@ canvas {
 .pill-hud {
     background: #f1f5f9;
     border: 1.5px solid #cbd5e1;
-    color: #0f172a;
+    color: #27303f;
     padding: 5px 12px;
     border-radius: 999px;
     font-size: 0.86rem;
@@ -354,9 +356,9 @@ canvas {
 }
 
 .btn-controles-pad {
-    background: #e0f2fe;
-    border: 1.5px solid #0284c7;
-    color: #0369a1;
+    background: #fef3c7;
+    border: 1.5px solid #f59e0b;
+    color: #78350f;
     padding: 5px 12px;
     border-radius: 999px;
     font-size: 0.85rem;
@@ -366,7 +368,7 @@ canvas {
 }
 
 .btn-controles-pad:hover {
-    background: #bae6fd;
+    background: #fde68a;
 }
 
 /* MODALES */
@@ -374,7 +376,7 @@ canvas {
     display: none;
     position: fixed;
     inset: 0;
-    background: rgba(15, 23, 42, 0.55);
+    background: rgba(39, 48, 63, 0.42);
     justify-content: center;
     align-items: center;
     z-index: 999;
@@ -387,21 +389,21 @@ canvas {
 
 .modal-contenido {
     background: #ffffff;
-    border: 2px solid #cbd5e1;
-    color: #0f172a;
-    border-radius: 18px;
+    border: 2px solid #e2d9c8;
+    color: #27303f;
+    border-radius: 20px;
     padding: 26px 22px;
     max-width: 480px;
     width: 100%;
     text-align: center;
-    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+    box-shadow: 0 18px 40px rgba(39, 48, 63, 0.18);
 }
 
 .badge-materia {
     display: inline-block;
-    background: #e0e7ff;
-    border: 1px solid #a5b4fc;
-    color: #3730a3;
+    background: #dbeafe;
+    border: 1px solid #93c5fd;
+    color: #1d4ed8;
     padding: 4px 12px;
     border-radius: 999px;
     font-size: 0.82rem;
@@ -413,7 +415,7 @@ canvas {
 .texto-pregunta {
     font-size: 1.12rem;
     font-weight: 700;
-    color: #0f172a;
+    color: #27303f;
     margin: 14px 0 18px;
     line-height: 1.45;
 }
@@ -427,8 +429,8 @@ canvas {
 
 .btn-opcion {
     background: #f8fafc;
-    border: 1.5px solid #94a3b8;
-    color: #0f172a;
+    border: 1.5px solid #cbd5e1;
+    color: #27303f;
     border-radius: 12px;
     padding: 11px 14px;
     font-size: 0.98rem;
@@ -440,11 +442,12 @@ canvas {
 .btn-opcion:hover {
     background: #e0f2fe;
     border-color: #0284c7;
+    color: #0369a1;
 }
 
 .resumen-texto {
     font-size: 1.02rem;
-    color: #334155;
+    color: #526071;
     font-weight: 500;
     line-height: 1.6;
     margin: 14px 0 18px;
