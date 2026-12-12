@@ -13,7 +13,7 @@ button,
     -webkit-tap-highlight-color: transparent;
 }
 
-/* Botón Jugar Ahora verde y ubicado debajo de su tarjeta en el menú */
+/* Botón Jugar Ahora debajo de su tarjeta en el menú */
 .card-juego {
     display: flex;
     flex-direction: column;
@@ -21,53 +21,52 @@ button,
 
 .btn-jugar,
 .btn-jugar:disabled {
-    opacity: 1 !important;
-    pointer-events: auto !important;
-    cursor: pointer !important;
+    opacity: 1;
+    pointer-events: auto;
+    cursor: pointer;
     touch-action: manipulation;
     display: block;
     width: 100%;
     max-width: 240px;
     margin: 14px auto 0;
     padding: 11px 18px;
-    background: #16a34a !important;
-    color: #ffffff !important;
-    border: 2px solid #14532d !important;
+    color: #ffffff;
+    border: 2px solid #cbd5e1;
     border-radius: 12px;
-    box-shadow: 0 4px 0 #14532d;
-    font-weight: 800;
+    box-shadow: 0 5px 14px rgba(39, 48, 63, 0.12);
+    font-weight: 700;
     font-size: 15px;
     text-align: center;
 }
 
 .btn-jugar:hover {
-    background: #22c55e !important;
+    transform: translateY(-1px);
 }
 
 .btn-jugar:active,
 .btn-jugar.presionado {
-    transform: translateY(2px);
-    box-shadow: 0 2px 0 #14532d;
-    background: #15803d !important;
+    transform: translateY(1px);
 }
 
 .btn-controles-pad {
     touch-action: manipulation;
-    padding: 5px 10px;
+    padding: 5px 11px;
     font-size: 12px;
     font-weight: 700;
-    border: 2px solid #1d2d44;
-    border-radius: 10px;
-    background: #ffffff;
-    color: #1d2d44;
-    box-shadow: 0 2px 0 #1d2d44;
+    border: 1.5px solid #f59e0b;
+    border-radius: 999px;
+    background: #fef3c7;
+    color: #78350f;
     cursor: pointer;
 }
 
+.btn-controles-pad:hover {
+    background: #fde68a;
+}
+
 .btn-controles-pad:active {
-    transform: translateY(2px);
-    box-shadow: 0 1px 0 #1d2d44;
-    background: #ffd166;
+    transform: translateY(1px);
+    background: #fcd34d;
 }
 
 /* Mensaje para poner el celular de lado (horizontal) — visible solo en móvil vertical */
@@ -77,12 +76,12 @@ button,
     max-width: 884px;
     margin: 6px auto 0;
     padding: 8px 12px;
-    background: #fef08a;
-    color: #1e293b;
-    border: 2px solid #eab308;
+    background: #fef3c7;
+    color: #78350f;
+    border: 1.5px solid #f59e0b;
     border-radius: 10px;
     font-size: 12px;
-    font-weight: 800;
+    font-weight: 700;
     text-align: center;
     box-sizing: border-box;
 }
@@ -98,21 +97,21 @@ button,
     max-width: 900px;
     margin: 6px auto 0;
     padding: 6px 10px;
-    background: rgba(255, 255, 255, 0.92);
-    border: 2px solid #1d2d44;
-    border-radius: 10px;
+    background: #f3ede2;
+    border: 1.5px solid #e2d9c8;
+    border-radius: 12px;
     box-sizing: border-box;
 }
 
 .chip-tecla {
     display: inline-block;
-    padding: 4px 8px;
+    padding: 4px 10px;
     font-size: 12px;
     font-weight: 700;
-    color: #1d2d44;
-    background: #fef3c7;
-    border: 1.5px solid #f59e0b;
-    border-radius: 8px;
+    color: #334155;
+    background: #ffffff;
+    border: 1.5px solid #d6cbb8;
+    border-radius: 9px;
 }
 
 /* Contenedor del canvas siempre en bloque propio */
@@ -133,7 +132,7 @@ button,
     height: auto;
     aspect-ratio: 900 / 520;
     margin: 0 auto;
-    border-radius: 12px;
+    border-radius: 16px;
     touch-action: none;
     box-sizing: border-box;
 }
@@ -149,7 +148,8 @@ button,
     max-width: 884px;
     margin: 8px auto 28px;
     padding: 12px 14px;
-    background: #1d2d44;
+    background: #f3ede2;
+    border: 2px solid #e2d9c8;
     border-radius: 18px;
     box-sizing: border-box;
     clear: both;
@@ -179,11 +179,11 @@ button,
     padding: 0 18px;
     font-size: 24px;
     font-weight: 800;
-    border: 2px solid #111827;
+    border: 2px solid #cbd5e1;
     border-radius: 16px;
     background: #ffffff;
-    color: #111827;
-    box-shadow: 0 4px 0 #111827;
+    color: #27303f;
+    box-shadow: 0 4px 10px rgba(39, 48, 63, 0.1);
     cursor: pointer;
 }
 
@@ -197,13 +197,14 @@ button,
 
 .btn-control-movil:active,
 .btn-control-movil.presionado {
-    transform: translateY(2px);
-    box-shadow: 0 1px 0 #111827;
-    background: #ffd166;
+    transform: translateY(1px);
+    background: #fef3c7;
+    border-color: #f59e0b;
 }
 
 .btn-fuego-movil {
-    background: #ff5400;
+    background: #ef4444;
+    border-color: #dc2626;
     color: #ffffff;
 }
 
@@ -283,6 +284,7 @@ button,
         margin: 0;
         padding: 0 12px;
         background: transparent;
+        border: none;
         pointer-events: none;
         z-index: 40;
     }
@@ -290,10 +292,11 @@ button,
     .controles-moviles .grupo-dpad,
     .controles-moviles .grupo-acciones {
         pointer-events: auto;
-        background: rgba(29, 45, 68, 0.58);
-        backdrop-filter: blur(3px);
+        background: rgba(255, 255, 255, 0.92);
+        border: 1.5px solid #cbd5e1;
         padding: 8px;
         border-radius: 18px;
+        box-shadow: 0 8px 20px rgba(39, 48, 63, 0.14);
     }
 
     .btn-control-movil {
@@ -301,7 +304,6 @@ button,
         height: 66px;
         padding: 0 14px;
         font-size: 20px;
-        opacity: 0.92;
     }
 
     .btn-mini-dpad {
